@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <!-- ================= 1. CONFIGURAÇÕES E FONTES (<head>) ================= -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>portifólio - Felipe Neto</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+
+ <!-- ================= 2. ESTILIZAÇÃO VISUAL (CSS) ================= -->
+  <style>
+    /* Cor de fundo principal da página */
+body {
+  background-color: #380547;
+}
+
+/* Tipografia e cores dos títulos principais e subtítulos */
+h1 {
+      font-weight: 900;
+      font-family: 'Montserrat', Arial, sans-serif;
+      color: rgb(250, 236, 42);
+      font-size: 2.5em;
+      max-width: 900px;
+      margin: 20px auto 0 auto;
+      padding: 0 20px;
+}
+
+h2, h3 {
+  font-family:'Montserrat', Arial, sans-serif;
+  color: rgb(250, 236, 42);
+}
+
+/* Estilo dos parágrafos e itens de lista */
+p,li{
+  font-family:'Montserrat', Arial, sans-serif;
+  color:#ffffff;
+  font-weight: 400;
+}
+
+li{
+  margin-bottom: 18px;
+  line-height: 1.5;
+}
+
+/* Barra de navegação fixa no topo e estilo dos links */
+nav {
+      background-color: #260330;
+      text-align: right;
+      padding: 15px;
+      border-radius: 10px;
+      margin: 15px auto 30px auto;
+      max-width: 900px;
+      position: sticky;
+      top: 10px;
+      z-index: 100;
+}
+
+nav a{
+color: #ffffff;
+text-decoration: none;
+font-weight: 700;
+margin: 0 15px;
+padding-bottom: 5px;
+transition: 0.3s;
+}
+
+ /* Destaque amarelo ao passar o mouse ou quando a seção está ativa */
+nav a:hover {
+  color:rgb(250, 236, 42);
+  border-bottom: 2px solid rgb(250, 236, 42);
+}
+
+nav a.ativo{
+  color: rgb(250, 236, 42);
+  border-bottom: 2px solid rgb(250, 236, 42);
+}
+
+/* Espaçamento e centralização padrão de todas as seções */
+section{
+  padding: 80px 20px;
+  margin-bottom: 40px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Estilização e efeito hover dos botões de contato */
+.botoes-contato{
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+
+.botao-social{
+  background-color: #260330;
+  color:rgb(250, 236, 42);
+  text-decoration: none;
+  font-weight: 700;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 2px solid rgb(250, 236, 42);
+  transition: 0.3s;
+  display: inline-block;
+}
+
+.botao-social:hover{
+  background-color: rgb(250, 236, 42);
+  color:#380547 ;
+}
+
+.bloco-lateral{
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.texto-lateral{
+  flex: 1;
+  min-width: 250px;
+}
+
+.imagem-lateral{
+  flex: 0 0 auto;
+}
+.imagem-lateral img,
+    .bloco-lateral > img {
+      max-width: 320px;
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      display: block;
+ }
+
+  </style>
+
+</head>
+
+<!-- ================= 3. CONTEÚDO DA PÁGINA (<body>) ================= -->
+ <body>
+
+  <!-- Menu de navegação com links âncora para cada seção -->
+<nav>
+<a href="#sobre-mim">Sobre Mim</a>
+<a href="#trajetoria">Trajetória e Impacto</a>
+<a href="#negocios">Empreendedorismo e Negócios</a>
+<a href="#visao">Visão</a>
+<a href="#contato">Contato & Criador</a>
+</nav>
+
+<!-- Título principal do portfólio -->
+  <h1>Felipe Neto</h1>
+
+  <!-- Seção 1: Apresentação geral e foto principal -->
+ <section id="sobre-mim">
+  <h2>Sobre Mim</h2>
+  <div class="bloco-lateral">
+    <div class="texto-lateral">
+  <p>Pioneiro na criação de conteúdo digital no Brasil, atua há mais de uma década<br>
+     conectando milhões de pessoas por meio do entretenimento, da informação e da cultura pop.<br>
+     O que começou em 2010 com opiniões autênticas na internet transformou-se em um dos maiores<br> ecossistemas de comunicação da América Latina,<br>
+    consolidando minha marca como referência em engajamento, inovação e relevância cultural.</p>
+     </div>
+
+    <div class="imagem-lateral">
+<img src="FN.jpg" alt="Foto do Felipe Neto" style="max-width: 100%;border-radius: 10px;">
+
+     </div>
+    </div>
+
+  </section>
+
+  <!-- Seção 2: Lista de destaques da carreira e imagem com o livro -->
+  <section id="trajetoria">
+      <h2>Trajetória e Impacto</h2>
+      <div class="bloco-lateral">
+        <div class="texto-lateral">
+      <p>Ao longo da carreira, transitou por diversas linguagens e formatos,<br>
+         adaptando-se constantemente às transformações do mercado digital.</p>
+         <ul>
+          <li><strong>Alcance Global:</strong> Um dos maiores canais do YouTube no Brasil e no mundo,<br> somando dezenas de milhões de inscritos e bilhões de visualizações acumuladas.</li>
+
+          <li><strong>Versatilidade de Conteúdo:</strong> Produção diversificada que abrange desde vlogs,<br>
+            humor e análises da cultura digital até debates sobre temas sociais relevantes e incentivo à leitura.</li>
+
+          <li><strong>Autor Best-Seller:</strong> Diversos livros publicados que lideraram listas de mais vendidos no país,<br>
+            aproximando o público jovem do universo literário.</li>
+         </ul>
+       </div>
+        <div class="imagem-lateral">
+<img src="Livro-FN.webp" alt="Felipe Neto segurando seu livro 'como enfrentar o ódio'" style="max-width: 100%; border-radius: 10px;">
+        </div>
+       </div>
+    </section>
+
+    <!-- Seção 3: Atuação empresarial e parcerias estratégicas -->
+    <section id="negocios">
+      <h2>Empreendedorismo e Negócios</h2>
+      <div class="bloco-lateral">
+        <div class="texto-lateral">
+      <p>Além da atuação frente às câmeras, dedica-se à gestão e criação de negócios voltados para a economia criativa e o mercado de influência:</p>
+      <div>
+        <ul>
+         <li><strong>Gestão de Talentos e Conteúdo: </strong>Fundador de empresas focadas na produção audiovisual,<br>
+          agenciamento de criadores e estratégias de marketing digital.</li>
+          <li><strong>Parcerias Estratégicas: </strong>Histórico de colaborações de alto impacto com grandes marcas globais,<br>
+          unindo storytelling autêntico a resultados expressivos de conversão e branding.</li>
+        </ul>
+      </div>
+         </div>
+         <img src="FN-play9.jpeg" alt="Foto do Felipe Neto em uma palestra sobre a Play9" style="max-width: 100%;border-radius: 10px;">
+        </div>
+    </section>
+
+     <!-- Seção 4: Propósito e futuro da comunicação digital -->
+    <section id="visao">
+      <h2>Visão</h2>
+      <div class="bloco-lateral">
+        <div class="texto-lateral">
+      <p>Acredita no poder da comunicação digital como ferramenta de transformação,<br>
+        entretenimento de qualidade e conexão genuína com a audiência.<br>
+        Seu foco permanece na criação de projetos inovadores que dialoguem com as novas gerações<br>
+         e definam o futuro do mercado de mídia.</p>
+        </div>
+        <img src="palestra-FN.webp" alt="Foto do Felipe neto em uma palestra sobre regulamentação das plataformas digitais" style="max-width: 100%;border-radius: 10px;">
+       </div>
+    </section>
+
+    <!-- Seção 5: Créditos da autora e botões externos (E-mail e GitHub) -->
+    <section id="contato">
+      <h2>Contato & Criador</h2>
+      <p>Portifólio desenvolvido por <strong>Isadora Silva Barbosa</strong>. Quer entrar em contato, tirar dúvidas ou propor parcerias? Conecte-se comigo pelas redes abaixo:</p>
+      <div class="botoes-contato">
+<a href="mailto:isadorasilvabarbosa.2026@gmail.com" class="botao-social">E-mail</a>
+<a href="https://github.com/isadorasilvabarbosa" target="_blank" class="botao-social">GitHub</a>
+      </div>
+    </section>
+
+    <!-- ================= 4. INTERATIVIDADE (JAVASCRIPT) ================= -->
+<script>
+  // Seleciona todas as seções e todos os links do menu superior
+const secoes=document.querySelectorAll('section');
+const linksmenu=document.querySelectorAll('nav a')
+// Faz a rolagem suave até a seção clicada no menu
+linksmenu.forEach(link=>{
+  link.addEventListener('click',function(evento){
+    evento.preventDefault();
+    const idDestino=this.getAttribute('href');
+    const secaoDestino=document.querySelector(idDestino);
+    secaoDestino.scrollIntoView({
+behavior:'smooth',
+block:'start'
+    });
+  });
+});
+// Destaca automaticamente o link do menu correspondente à seção na tela
+window.addEventListener('scroll',()=>{
+  let secaoAtual='';
+  secoes.forEach(secao=>{
+    const toposecao=secao.offsetTop;
+    if(window.scrollY>=toposecao-150){secaoAtual=secao.getAttribute('id');
+
+    }
+  });
+  linksmenu.forEach(link=>{
+    link.classList.remove('ativo');
+    if(link.getAttribute('href')==='#'+secaoAtual){link.classList.add('ativo');
+      
+    }
+  })
+})
+</script>
+
+ </body>
+</html>
